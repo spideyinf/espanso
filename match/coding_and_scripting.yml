@@ -107,6 +107,9 @@ matches:
   - trigger: "'sum"
     replace: 'Summarize the ACs for of this scope via markdown checkbox, keep it short and concise from what we have done'
     word: true
+  - trigger: "'cm"
+    replace: "- Commit this\n\n - Summarize the ACs for of this scope via markdown checkbox, keep it short and concise from what we have done\n\n - Submit that PR with the AC sum as description\n - Link to the associated ticket/task\n - No coauthor"
+    word: true
   - trigger: "'dnc"
     replace: 'Do not commit it yet'
     word: true
