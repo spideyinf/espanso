@@ -1,0 +1,126 @@
+matches:
+  - trigger: "'wtl"
+    replace: "Writing to Learn"
+    word: true
+  - trigger: "'wt"
+    replace: "Writing tab"
+    word: true
+  - trigger: "'fh"
+    replace: "The Full Hand"
+    word: true
+  - trigger: "'fhp"
+    replace: "The Full Hand ($4.99 once)"
+    word: true
+  - trigger: "'pf"
+    replace: "The preface"
+    word: true
+  - trigger: "'swl"
+    replace: "Start with little"
+    word: true
+  - trigger: "'nol"
+    replace: "You need one line."
+    word: true
+  - trigger: "'alk"
+    replace: "A look inside"
+    word: true
+  - trigger: "'pit"
+    replace: "Photograph it"
+    word: true
+  - trigger: "'et"
+    replace: "Edit tools"
+    word: true
+  - trigger: "'ytl"
+    replace: "Your tools"
+    word: true
+  - trigger: "'twu"
+    replace: "Tools wrap-up"
+    word: true
+  - trigger: "'isp"
+    replace: "Inspire"
+    word: true
+  - trigger: "'wti"
+    replace: "Watch the ink"
+    word: true
+  - trigger: "'fwd"
+    replace: "Flow, Wet, Dry"
+    word: true
+  - trigger: "'nbk"
+    replace: "The Notebook"
+    word: true
+  - trigger: "'mab"
+    replace: "Make it a book"
+    word: true
+  - trigger: "'op"
+    replace: "Open page"
+    word: true
+  - trigger: "'hk"
+    replace: "Hand-drawn kit"
+    word: true
+  - trigger: "'pns"
+    replace: "Pinyon Script"
+    word: true
+  - trigger: "'ast"
+    replace: "App Store screenshots"
+    word: true
+  - trigger: "'ftd"
+    replace: "Free to download"
+    word: true
+  - trigger: "'nad"
+    replace: "No in-app ads"
+    word: true
+  - trigger: "'iap"
+    replace: "optional in-app purchase"
+    word: true
+    propagate_case: true
+  - trigger: "'uls"
+    replace: "unlimited sections"
+    word: true
+    propagate_case: true
+  - trigger: "'a26"
+    replace: "all 26 letters"
+    word: true
+    propagate_case: true
+  - trigger: "'osp"
+    replace: "one section is one page"
+    word: true
+    propagate_case: true
+  - trigger: "'tks"
+    replace: "takes and sections"
+    word: true
+    propagate_case: true
+  - trigger: "'lp"
+    replace: "letter practice"
+    word: true
+    propagate_case: true
+  - trigger: "'qsl"
+    replace: "quote slides"
+    word: true
+    propagate_case: true
+  - trigger: "'ps"
+    replace: "practice sheet"
+    word: true
+    propagate_case: true
+  - trigger: "'pss"
+    replace: "practice sheets"
+    word: true
+    propagate_case: true
+  - trigger: "'dtk"
+    replace: "design tokens"
+    word: true
+    propagate_case: true
+  - trigger: "'lpr"
+    replace: "logo prototype"
+    word: true
+    propagate_case: true
+  - trigger: "'itl"
+    replace: "icon tile"
+    word: true
+    propagate_case: true
+  - trigger: "'pni"
+    replace: "pen, nib, ink, paper"
+    word: true
+    propagate_case: true
+  - trigger: "'pip"
+    replace: "pen, ink and paper"
+    word: true
+    propagate_case: true
