@@ -1,5 +1,5 @@
 matches:
-  - trigger: "'wtl"
+  - trigger: "'w"
     replace: "Writing to Learn"
     word: true
   - trigger: "'wt"
@@ -124,3 +124,33 @@ matches:
     replace: "pen, ink and paper"
     word: true
     propagate_case: true
+  - trigger: "'wsite"
+    replace: "https://www.writing-to-learn.com"
+    word: true
+  - trigger: "'wapp"
+    replace: "https://www.writing-to-learn.com/app"
+    word: true
+  - trigger: "'wstore"
+    replace: "https://apps.apple.com/app/writing-to-learn/id6838169967"
+    word: true
+  - trigger: "'wid"
+    replace: "6838169967"
+    word: true
+  - trigger: "'wqr"
+    replace: "https://www.writing-to-learn.com/app-store-qr.png"
+    word: true
+  - trigger: "'wnew"
+    replace: "https://www.writing-to-learn.com/changelog"
+    word: true
+  - trigger: "'wprivacy"
+    replace: "https://www.writing-to-learn.com/privacy"
+    word: true
+  - trigger: "'wsupport"
+    replace: "https://www.writing-to-learn.com/support"
+    word: true
+  - trigger: "'wdelete"
+    replace: "https://www.writing-to-learn.com/data-deletion"
+    word: true
+  - trigger: "'wmail"
+    replace: "admin@writing-to-learn.com"
+    word: true
